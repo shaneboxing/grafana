@@ -1,19 +1,19 @@
 <div align="center">
-<img src="./logo.png" alt="react-editext" width="200" />
+<img src="./logo.png" alt="monotype" width="200" />
 </div>
 
 [![FreePalestine.Dev](https://freepalestine.dev/header/1)](https://freepalestine.dev)
 
-# react-editext
+# monotype
 
 > Editable Text Component for React Applications
 
-[![NPM](https://img.shields.io/npm/v/react-editext.svg)](https://www.npmjs.com/package/react-editext)
-[![npm](https://img.shields.io/npm/dm/react-editext.svg)](https://www.npmjs.com/package/react-editext)
-[![Github](https://github.com/alioguzhan/react-editext/workflows/build/badge.svg)](https://github.com/alioguzhan/react-editext/actions)
-[![codecov](https://codecov.io/gh/alioguzhan/react-editext/branch/master/graph/badge.svg)](https://codecov.io/gh/alioguzhan/react-editext)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=alioguzhan_react-editext&metric=alert_status)](https://sonarcloud.io/dashboard?id=alioguzhan_react-editext)
-![Github All Contributors](https://img.shields.io/github/all-contributors/alioguzhan/react-editext)
+[![NPM](https://img.shields.io/npm/v/monotype.svg)](https://www.npmjs.com/package/monotype)
+[![npm](https://img.shields.io/npm/dm/monotype.svg)](https://www.npmjs.com/package/monotype)
+[![Github](https://github.com/alioguzhan/monotype/workflows/build/badge.svg)](https://github.com/alioguzhan/monotype/actions)
+[![codecov](https://codecov.io/gh/alioguzhan/monotype/branch/master/graph/badge.svg)](https://codecov.io/gh/alioguzhan/monotype)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=alioguzhan_monotype&metric=alert_status)](https://sonarcloud.io/dashboard?id=alioguzhan_monotype)
+![Github All Contributors](https://img.shields.io/github/all-contributors/alioguzhan/monotype)
 [![FreePalestine.Dev](https://freepalestine.dev/badge?t=d&u=0&r=1)](https://freepalestine.dev)
 
 This project is generated from [react-typescript-library template](https://github.com/alioguzhan/react-typescript-library).
@@ -21,23 +21,23 @@ This project is generated from [react-typescript-library template](https://githu
 ## Install
 
 ```bash
-npm install --save react-editext
+npm install --save monotype
 ```
 
 Or with yarn:
 
 ```bash
-yarn add react-editext
+yarn add monotype
 ```
 
 ## Usage
 
-EdiText is highly customizable. You can see more examples [here](https://alioguzhan.github.io/react-editext/). Here is a basic usage:
+EdiText is highly customizable. You can see more examples [here](https://alioguzhan.github.io/monotype/). Here is a basic usage:
 
 ```jsx
 import React, { useState } from 'react';
 
-import EdiText from 'react-editext';
+import EdiText from 'monotype';
 
 function Example(props) {
   const [value, setValue] = useState('What is real? How do you define real?');
@@ -56,7 +56,7 @@ function Example(props) {
 
 There is also a codesandbox template that you can fork and play with it:
 
-[![Edit react-editext-template](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/react-editext-template-5twrh?fontsize=14&hidenavigation=1&theme=dark)
+[![Edit monotype-template](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/monotype-template-5twrh?fontsize=14&hidenavigation=1&theme=dark)
 
 You can customize almost everything based on your needs. Please navigate to [Props](#Props) section. I mean, just scroll down.
 
@@ -82,22 +82,22 @@ You can customize almost everything based on your needs. Please navigate to [Pro
 | saveButtonClassName    | string              | No       |               | Custom class name for save button.                                                                                                                                                                           |
 | cancelButtonClassName  | string              | No       |               | Custom class name for cancel button.                                                                                                                                                                         |
 | editButtonClassName    | string              | No       |               | Custom class name for edit button.                                                                                                                                                                           |
-| viewContainerClassName | string              | No       |               | Custom class name for the container in `view` mode.[See here](https://alioguzhan.github.io/react-editext/#custom-classes-for-containers)                                                                     |
-| editContainerClassName | string              | No       |               | Custom class name for the container in edit mode. Will be set to `viewContainerClassName` if you set it and omit this. See [here](https://alioguzhan.github.io/react-editext/#custom-classes-for-containers) |
+| viewContainerClassName | string              | No       |               | Custom class name for the container in `view` mode.[See here](https://alioguzhan.github.io/monotype/#custom-classes-for-containers)                                                                     |
+| editContainerClassName | string              | No       |               | Custom class name for the container in edit mode. Will be set to `viewContainerClassName` if you set it and omit this. See [here](https://alioguzhan.github.io/monotype/#custom-classes-for-containers) |
 | hideIcons              | bool                | No       | `false`       | Set it to `true` if you don't want to see default icons on action buttons. See Examples page for more details.                                                                                               |
-| buttonsAlign           | string              | No       | `after`       | Set this to `before` if you want to locate action buttons before the input instead of after it. See [here](https://alioguzhan.github.io/react-editext/#change-buttons-location).                             |
+| buttonsAlign           | string              | No       | `after`       | Set this to `before` if you want to locate action buttons before the input instead of after it. See [here](https://alioguzhan.github.io/monotype/#change-buttons-location).                             |
 | editOnViewClick        | bool                | No       | `false`       | Set it to `true` if you want clicking on the view to activate the editor.                                                                                                                                    |
 | editing                | bool                | No       | `false`       | Set it to `true` if you want the view state to be edit mode.                                                                                                                                                 |
-| onEditingStart         | function            | No       |               | Function that will be called when the editing mode is active. See [here](https://alioguzhan.github.io/react-editext/#events)                                                                                 |
-| showButtonsOnHover     | bool                | No       | `false`       | Set it to `true` if you want to display action buttons **only** when the text hovered by the user. See [here](https://alioguzhan.github.io/react-editext/#show-on-hover)                                     |
+| onEditingStart         | function            | No       |               | Function that will be called when the editing mode is active. See [here](https://alioguzhan.github.io/monotype/#events)                                                                                 |
+| showButtonsOnHover     | bool                | No       | `false`       | Set it to `true` if you want to display action buttons **only** when the text hovered by the user. See [here](https://alioguzhan.github.io/monotype/#show-on-hover)                                     |
 | submitOnEnter          | bool                | No       | `false`       | Set it to `true` if you want to submit the form when `Enter` is pressed. **Be careful if you have multiple instances of `<EdiText/>` on the same page.**                                                     |
-| cancelOnEscape         | bool                | No       | `false`       | Set it to `true` if you want to cancel the form when `Escape` is pressed. See [here](https://alioguzhan.github.io/react-editext/#save-on-enter)                                                              |
-| cancelOnUnfocus        | bool                | No       | `false`       | Set it to `true` if you want to cancel the form when clicked outside of the input. See [here](https://alioguzhan.github.io/react-editext/#cancel-on-blur)                                                    |
-| submitOnUnfocus        | bool                | No       | `false`       | Set it to `true` if you want to submit the form when clicked outside of the input. See [here](https://alioguzhan.github.io/react-editext/#submit-on-blur)                                                    |
-| startEditingOnFocus    | bool                | No       | `false`       | Activates the edit mode when the view container is in focus. See [here](https://alioguzhan.github.io/react-editext/#edit-on-focus)                                                                           |
-| startEditingOnEnter    | bool                | No       | `false`       | Activates the edit mode when the `Enter` key is pressed. See [here](https://alioguzhan.github.io/react-editext/#edit-on-enter)                                                                               |
+| cancelOnEscape         | bool                | No       | `false`       | Set it to `true` if you want to cancel the form when `Escape` is pressed. See [here](https://alioguzhan.github.io/monotype/#save-on-enter)                                                              |
+| cancelOnUnfocus        | bool                | No       | `false`       | Set it to `true` if you want to cancel the form when clicked outside of the input. See [here](https://alioguzhan.github.io/monotype/#cancel-on-blur)                                                    |
+| submitOnUnfocus        | bool                | No       | `false`       | Set it to `true` if you want to submit the form when clicked outside of the input. See [here](https://alioguzhan.github.io/monotype/#submit-on-blur)                                                    |
+| startEditingOnFocus    | bool                | No       | `false`       | Activates the edit mode when the view container is in focus. See [here](https://alioguzhan.github.io/monotype/#edit-on-focus)                                                                           |
+| startEditingOnEnter    | bool                | No       | `false`       | Activates the edit mode when the `Enter` key is pressed. See [here](https://alioguzhan.github.io/monotype/#edit-on-enter)                                                                               |
 | tabIndex               | number              | No       |               | An helper shortcut in case you want to pass the same tabIndex to both `viewProps` and `inputProps`.                                                                                                          |
-| renderValue            | function            | No       |               | Custom render method for the content in the view mode.Use this prop to customize the displayed value in view mode. [See here](https://alioguzhan.github.io/react-editext#render-value)                       |
+| renderValue            | function            | No       |               | Custom render method for the content in the view mode.Use this prop to customize the displayed value in view mode. [See here](https://alioguzhan.github.io/monotype#render-value)                       |
 | canEdit                | function or boolean | No       | `true`        | A function or boolean prop that returns a boolean. If it returns `true` the input will be editable. If it returns `false` the input will be read-only.                                                       |
 
 ## Styling with `styled-components`
@@ -151,7 +151,7 @@ textarea {
 }
 ```
 
-> See [the example code](https://alioguzhan.github.io/react-editext/#styled-components).
+> See [the example code](https://alioguzhan.github.io/monotype/#styled-components).
 
 ## Browser Support
 
@@ -199,30 +199,30 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 <table>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/jdoklovic"><img src="https://avatars2.githubusercontent.com/u/620106?v=4?s=100" width="100px;" alt="jdoklovic"/><br /><sub><b>jdoklovic</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/commits?author=jdoklovic" title="Code">💻</a></td>
-      <td align="center"><a href="https://github.com/wesoft-systems"><img src="https://avatars3.githubusercontent.com/u/8137662?v=4?s=100" width="100px;" alt="Obed Castillo"/><br /><sub><b>Obed Castillo</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/commits?author=wesoft-systems" title="Code">💻</a></td>
-      <td align="center"><a href="https://brunoaderaldo.netlify.com/"><img src="https://avatars3.githubusercontent.com/u/14007590?v=4?s=100" width="100px;" alt="Bruno Aderaldo"/><br /><sub><b>Bruno Aderaldo</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3ABrunoAderaldo" title="Bug reports">🐛</a> <a href="https://github.com/alioguzhan/react-editext/commits?author=BrunoAderaldo" title="Code">💻</a></td>
+      <td align="center"><a href="https://github.com/jdoklovic"><img src="https://avatars2.githubusercontent.com/u/620106?v=4?s=100" width="100px;" alt="jdoklovic"/><br /><sub><b>jdoklovic</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/commits?author=jdoklovic" title="Code">💻</a></td>
+      <td align="center"><a href="https://github.com/wesoft-systems"><img src="https://avatars3.githubusercontent.com/u/8137662?v=4?s=100" width="100px;" alt="Obed Castillo"/><br /><sub><b>Obed Castillo</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/commits?author=wesoft-systems" title="Code">💻</a></td>
+      <td align="center"><a href="https://brunoaderaldo.netlify.com/"><img src="https://avatars3.githubusercontent.com/u/14007590?v=4?s=100" width="100px;" alt="Bruno Aderaldo"/><br /><sub><b>Bruno Aderaldo</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3ABrunoAderaldo" title="Bug reports">🐛</a> <a href="https://github.com/alioguzhan/monotype/commits?author=BrunoAderaldo" title="Code">💻</a></td>
       <td align="center"><a href="https://github.com/esskar"><img src="https://avatars1.githubusercontent.com/u/65206?v=4?s=100" width="100px;" alt="Sascha Kiefer"/><br /><sub><b>Sascha Kiefer</b></sub></a><br /><a href="#question-esskar" title="Answering Questions">💬</a> <a href="#ideas-esskar" title="Ideas, Planning, & Feedback">🤔</a></td>
-      <td align="center"><a href="https://github.com/sanehab"><img src="https://avatars0.githubusercontent.com/u/36003641?v=4?s=100" width="100px;" alt="Ehab Alsharif"/><br /><sub><b>Ehab Alsharif</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/commits?author=sanehab" title="Code">💻</a> <a href="https://github.com/alioguzhan/react-editext/commits?author=sanehab" title="Documentation">📖</a></td>
-      <td align="center"><a href="http://agiliti.in"><img src="https://avatars3.githubusercontent.com/u/4962589?v=4?s=100" width="100px;" alt="Harsha N Hegde"/><br /><sub><b>Harsha N Hegde</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Ahnhegde" title="Bug reports">🐛</a> <a href="https://github.com/alioguzhan/react-editext/commits?author=hnhegde" title="Code">💻</a></td>
-      <td align="center"><a href="http://www.creativesoapbox.com"><img src="https://avatars1.githubusercontent.com/u/940266?v=4?s=100" width="100px;" alt="Justin Kuntz"/><br /><sub><b>Justin Kuntz</b></sub></a><br /><a href="#ideas-justinkuntz" title="Ideas, Planning, & Feedback">🤔</a> <a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Ajustinkuntz" title="Bug reports">🐛</a></td>
+      <td align="center"><a href="https://github.com/sanehab"><img src="https://avatars0.githubusercontent.com/u/36003641?v=4?s=100" width="100px;" alt="Ehab Alsharif"/><br /><sub><b>Ehab Alsharif</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/commits?author=sanehab" title="Code">💻</a> <a href="https://github.com/alioguzhan/monotype/commits?author=sanehab" title="Documentation">📖</a></td>
+      <td align="center"><a href="http://agiliti.in"><img src="https://avatars3.githubusercontent.com/u/4962589?v=4?s=100" width="100px;" alt="Harsha N Hegde"/><br /><sub><b>Harsha N Hegde</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3Ahnhegde" title="Bug reports">🐛</a> <a href="https://github.com/alioguzhan/monotype/commits?author=hnhegde" title="Code">💻</a></td>
+      <td align="center"><a href="http://www.creativesoapbox.com"><img src="https://avatars1.githubusercontent.com/u/940266?v=4?s=100" width="100px;" alt="Justin Kuntz"/><br /><sub><b>Justin Kuntz</b></sub></a><br /><a href="#ideas-justinkuntz" title="Ideas, Planning, & Feedback">🤔</a> <a href="https://github.com/alioguzhan/monotype/issues?q=author%3Ajustinkuntz" title="Bug reports">🐛</a></td>
     </tr>
     <tr>
       <td align="center"><a href="http://soncco.com"><img src="https://avatars0.githubusercontent.com/u/1321736?v=4?s=100" width="100px;" alt="Braulio Soncco"/><br /><sub><b>Braulio Soncco</b></sub></a><br /><a href="#ideas-soncco" title="Ideas, Planning, & Feedback">🤔</a></td>
-      <td align="center"><a href="https://github.com/zig"><img src="https://avatars3.githubusercontent.com/u/85303?v=4?s=100" width="100px;" alt="zig"/><br /><sub><b>zig</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Azig" title="Bug reports">🐛</a></td>
+      <td align="center"><a href="https://github.com/zig"><img src="https://avatars3.githubusercontent.com/u/85303?v=4?s=100" width="100px;" alt="zig"/><br /><sub><b>zig</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3Azig" title="Bug reports">🐛</a></td>
       <td align="center"><a href="https://github.com/isaiahtaylor"><img src="https://avatars1.githubusercontent.com/u/57509275?v=4?s=100" width="100px;" alt="Isaiah Taylor"/><br /><sub><b>Isaiah Taylor</b></sub></a><br /><a href="#ideas-isaiahtaylor" title="Ideas, Planning, & Feedback">🤔</a></td>
       <td align="center"><a href="https://github.com/anz000"><img src="https://avatars2.githubusercontent.com/u/12726957?v=4?s=100" width="100px;" alt="anz000"/><br /><sub><b>anz000</b></sub></a><br /><a href="#ideas-anz000" title="Ideas, Planning, & Feedback">🤔</a></td>
       <td align="center"><a href="https://github.com/amirmishani"><img src="https://avatars0.githubusercontent.com/u/11446580?v=4?s=100" width="100px;" alt="Amir M"/><br /><sub><b>Amir M</b></sub></a><br /><a href="#ideas-amirmishani" title="Ideas, Planning, & Feedback">🤔</a></td>
-      <td align="center"><a href="https://github.com/harshilparmar"><img src="https://avatars3.githubusercontent.com/u/45915468?v=4?s=100" width="100px;" alt="Harshil Parmar"/><br /><sub><b>Harshil Parmar</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/commits?author=harshilparmar" title="Documentation">📖</a></td>
-      <td align="center"><a href="http://brandonbits.com"><img src="https://avatars.githubusercontent.com/u/17344791?v=4?s=100" width="100px;" alt="Brandon Paris"/><br /><sub><b>Brandon Paris</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Abrandonparis" title="Bug reports">🐛</a></td>
+      <td align="center"><a href="https://github.com/harshilparmar"><img src="https://avatars3.githubusercontent.com/u/45915468?v=4?s=100" width="100px;" alt="Harshil Parmar"/><br /><sub><b>Harshil Parmar</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/commits?author=harshilparmar" title="Documentation">📖</a></td>
+      <td align="center"><a href="http://brandonbits.com"><img src="https://avatars.githubusercontent.com/u/17344791?v=4?s=100" width="100px;" alt="Brandon Paris"/><br /><sub><b>Brandon Paris</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3Abrandonparis" title="Bug reports">🐛</a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://chris.schaub.com"><img src="https://avatars.githubusercontent.com/u/3321008?v=4?s=100" width="100px;" alt="Christopher Schaub"/><br /><sub><b>Christopher Schaub</b></sub></a><br /><a href="#ideas-chrisschaub" title="Ideas, Planning, & Feedback">🤔</a></td>
-      <td align="center"><a href="https://krzysztofdanek.pl"><img src="https://avatars.githubusercontent.com/u/1758834?v=4?s=100" width="100px;" alt="Krzysztof Danek"/><br /><sub><b>Krzysztof Danek</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Achrisdanek" title="Bug reports">🐛</a></td>
-      <td align="center"><a href="http://kalashnikovisme.medium.com"><img src="https://avatars.githubusercontent.com/u/2001025?v=4?s=100" width="100px;" alt="Pavel Kalashnikov"/><br /><sub><b>Pavel Kalashnikov</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Akalashnikovisme" title="Bug reports">🐛</a></td>
-      <td align="center"><a href="http://bocinec.sk"><img src="https://avatars.githubusercontent.com/u/169748?v=4?s=100" width="100px;" alt="Ján Bočínec"/><br /><sub><b>Ján Bočínec</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Ajohnnypea" title="Bug reports">🐛</a></td>
+      <td align="center"><a href="https://krzysztofdanek.pl"><img src="https://avatars.githubusercontent.com/u/1758834?v=4?s=100" width="100px;" alt="Krzysztof Danek"/><br /><sub><b>Krzysztof Danek</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3Achrisdanek" title="Bug reports">🐛</a></td>
+      <td align="center"><a href="http://kalashnikovisme.medium.com"><img src="https://avatars.githubusercontent.com/u/2001025?v=4?s=100" width="100px;" alt="Pavel Kalashnikov"/><br /><sub><b>Pavel Kalashnikov</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3Akalashnikovisme" title="Bug reports">🐛</a></td>
+      <td align="center"><a href="http://bocinec.sk"><img src="https://avatars.githubusercontent.com/u/169748?v=4?s=100" width="100px;" alt="Ján Bočínec"/><br /><sub><b>Ján Bočínec</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3Ajohnnypea" title="Bug reports">🐛</a></td>
       <td align="center"><a href="https://github.com/shubh057"><img src="https://avatars.githubusercontent.com/u/83571748?v=4?s=100" width="100px;" alt="shubh057"/><br /><sub><b>shubh057</b></sub></a><br /><a href="#ideas-shubh057" title="Ideas, Planning, & Feedback">🤔</a></td>
-      <td align="center"><a href="https://github.com/sanjain-progress"><img src="https://avatars.githubusercontent.com/u/90894396?v=4?s=100" width="100px;" alt="Sachin Jain"/><br /><sub><b>Sachin Jain</b></sub></a><br /><a href="https://github.com/alioguzhan/react-editext/issues?q=author%3Asanjain-progress" title="Bug reports">🐛</a></td>
+      <td align="center"><a href="https://github.com/sanjain-progress"><img src="https://avatars.githubusercontent.com/u/90894396?v=4?s=100" width="100px;" alt="Sachin Jain"/><br /><sub><b>Sachin Jain</b></sub></a><br /><a href="https://github.com/alioguzhan/monotype/issues?q=author%3Asanjain-progress" title="Bug reports">🐛</a></td>
       <td align="center"><a href="https://znap.link/seyed-sina"><img src="https://avatars.githubusercontent.com/u/2351721?v=4?s=100" width="100px;" alt="SeYeD Sina"/><br /><sub><b>SeYeD Sina</b></sub></a><br /><a href="#ideas-spostad7" title="Ideas, Planning, & Feedback">🤔</a></td>
     </tr>
   </tbody>
