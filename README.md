@@ -4,7 +4,7 @@
 
 [![FreePalestine.Dev](https://freepalestine.dev/header/1)](https://freepalestine.dev)
 
-# shadcn
+# ConfigurationSupport
 
 > Editable Text Component for React Applications
 
