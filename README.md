@@ -4,7 +4,7 @@
 
 [![FreePalestine.Dev](https://freepalestine.dev/header/1)](https://freepalestine.dev)
 
-# ConfigurationSupport
+# fonttools
 
 > Editable Text Component for React Applications
 
